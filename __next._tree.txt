@@ -1,0 +1,3 @@
+:HL["/light-up-a-star/_next/static/css/e6ceede8b7b30345.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"0qVP_MgVidFID9hT0H2i6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
